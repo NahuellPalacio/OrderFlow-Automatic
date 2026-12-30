@@ -1,0 +1,123 @@
+{"tipo": "EJ_SESION", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "entorno": "sandbox", "version": "0.4.0", "sesion": "ses-prueba", "autorizacion": "ARMADO", "limites": {"riesgo_usd": "10", "nocional_max_usd": "2500", "perdida_diaria_usd": "30", "reserva_usd": "25", "racha": 3}}
+{"tipo": "EJ_REFERENCIA", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "punto_partida": "100000", "equity_referencia": "5000", "nota": "Referencia Ascent de USD 5.000 desde un punto de partida conciliado"}
+{"tipo": "EJ_RIESGO", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "motivo": "DIA_NUEVO", "base_dia": "5000", "nota": "Base diaria, racha y pausa diaria se renuevan por día UTC. Los demás bloqueos no cambian."}
+{"tipo": "EJ_CONCILIACION", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "resultado": "OK", "motivo": "inicio", "fills_recuperados": 0, "posiciones": 0, "ordenes": 0}
+{"tipo": "EJ_ESTADO", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "ARMADO", "autorizacion": "ARMADO", "causas": [], "ultima_sync": "2027-01-01T12:00:12Z", "nivel": 1, "meta": "5250", "equity": "5000", "equity_origen": "plataforma", "margen_piso": "250", "cuenta_prueba": {"equity": "100000", "saldo": "100000", "saldo_inicial": "100000"}, "riesgo": {"dia": 20819, "base_dia": "5000", "racha": 0, "pausa": false, "corte": false}, "incidentes": []}
+{"tipo": "EJ_FLUJO", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "SIN_COHERENCIA", "causa": "Conectando: se espera el estado completo"}
+{"tipo": "EJ_BLOQUEO", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "causa": "FLUJO", "detalle": "Conectando: se espera el estado completo", "persistente": false}
+{"tipo": "EJ_FLUJO", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "AL_DIA"}
+{"tipo": "EJ_DESBLOQUEO", "utc": "2027-01-01T12:00:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "causa": "FLUJO"}
+{"tipo": "COMIENZO", "utc": "2027-01-01T12:00:00Z", "modelo": "demo-ficticia", "mercados": ["BTCUSDT"], "consultas_maximas": 6, "objetivo_nivel": 4, "solo_simulacion": false, "modo": "SANDBOX"}
+{"tipo": "CONTEXTO_INICIAL", "mercados": {"BTCUSDT": [["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"], ["100", "100.01", "99.99", "100"]]}}
+{"tipo": "EJ_PROPUESTA", "utc": "2027-01-01T12:00:19Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "propuesta_id": "prop-37b6195836b0c2eef6c2", "sesion": "ses-prueba", "ventana": "2027-01-01T12:00:00Z", "mercado": "BTCUSDT", "accion": "LONG", "stop_pb": 50, "objetivo_pb": 100, "nivel": 1, "vigente_desde": "2027-01-01T12:01:00Z", "plazo": "2027-01-01T12:01:10Z", "fundamento": "Máximos y mínimos ascendentes en las últimas velas. Se invalida si pierde el mínimo previo.", "contexto_sha256": "3e107967061d00240264830b2386cc6b217847a25e8b66f3f68f5028f7e24b9b", "candidatos": ["BTCUSDT"]}
+{"tipo": "DECISION", "utc": "2027-01-01T12:00:00Z", "recibida": "2027-01-01T12:00:19Z", "nivel": 1, "equity": "5000.00", "contexto_sha256": "3e107967061d00240264830b2386cc6b217847a25e8b66f3f68f5028f7e24b9b", "decision": {"accion": "LONG", "mercado": "BTCUSDT", "stop_pb": 50, "objetivo_pb": 100, "fundamento": "Máximos y mínimos ascendentes en las últimas velas. Se invalida si pierde el mínimo previo."}, "solo_lectura": false, "propuesta_id": "prop-37b6195836b0c2eef6c2"}
+{"tipo": "EJ_ENVIO", "utc": "2027-01-01T12:01:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "operacion": "ENTRADA", "propuesta_id": "prop-37b6195836b0c2eef6c2", "intencion_id": "int-a13214fee188c4a4366a", "client_order_id": "al-73d126ce5c6765389daf", "metodo": "POST", "ruta": "/v1/orders", "mercado": "BTCUSDT", "market_id": "binance|BTCUSDT", "lado": "buy", "cantidad": "0.01297", "precio_esperado": "100000", "stop": "99500", "objetivo": "101000", "riesgo_estimado": "9.99485259441", "nocional": "1298.4268297", "tolerancia_pb": "10", "fuente_disparo": "último precio operado", "referencia_equity": "punto medio del libro", "cuerpo_sha256": "b0a10870de79f793f15623bfce79bce5c2852f8950fc5b1fa36d91ea5af818c6"}
+{"tipo": "EJ_ACEPTACION", "utc": "2027-01-01T12:01:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "propuesta_id": "prop-37b6195836b0c2eef6c2", "intencion_id": "int-a13214fee188c4a4366a", "client_order_id": "al-73d126ce5c6765389daf", "order_id": "ord-0001", "estado_plataforma": "pending", "http": 201, "nota": "Aceptación no es ejecución. Se espera el fill informado por la plataforma."}
+{"tipo": "EJ_ESTADO", "utc": "2027-01-01T12:01:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "ARMADO", "autorizacion": "ARMADO", "causas": [], "ultima_sync": "2027-01-01T12:00:12Z", "nivel": 1, "meta": "5250", "equity": "5000", "equity_origen": "plataforma", "margen_piso": "250", "cuenta_prueba": {"equity": "100000", "saldo": "100000", "saldo_inicial": "100000"}, "riesgo": {"dia": 20819, "base_dia": "5000", "racha": 0, "pausa": false, "corte": false}, "orden_pendiente": {"intencion_id": "int-a13214fee188c4a4366a", "client_order_id": "al-73d126ce5c6765389daf", "order_id": "ord-0001", "estado": "ACEPTADA", "mercado": "BTCUSDT"}, "incidentes": [], "flujo": "AL_DIA"}
+{"tipo": "EJ_FILL_TOTAL", "utc": "2027-01-01T12:01:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "papel": "ENTRADA", "propuesta_id": "prop-37b6195836b0c2eef6c2", "intencion_id": "int-a13214fee188c4a4366a", "fill_id": "ord-0001", "client_order_id": "al-73d126ce5c6765389daf", "order_id": "ord-0001", "mercado": "BTCUSDT", "lado": "buy", "cantidad": "0.01297", "precio": "100010", "acumulado": "0.01297", "pedida": "0.01297", "comision": "0.38913891", "origen": "flujo"}
+{"tipo": "EJ_PROTECCION", "utc": "2027-01-01T12:01:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "CONFIRMADA", "intencion_id": "int-a13214fee188c4a4366a", "order_id": "ord-0001", "mercado": "BTCUSDT", "cantidad_protegida": "0.01297", "sl": {"order_id": "ord-0003", "precio": "99500", "cantidad": "0.01297", "estado": "resting", "completa": true}, "tp": {"order_id": "ord-0004", "precio": "101000", "cantidad": "0.01297", "estado": "resting", "completa": true}, "nota": "Un stop reduce el riesgo. No garantiza el precio de salida."}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:00:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:01:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:02:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:03:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:04:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:05:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:06:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:07:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:08:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:09:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:10:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:11:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:12:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:13:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:14:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "DECISION", "utc": "2027-01-01T12:15:00Z", "recibida": "2027-01-01T12:15:19Z", "nivel": 1, "equity": "4999.48", "contexto_sha256": "7b81ef3a71d8a0ded1c87b5f4d957fcb58c0030b23107c54ab3966f5cf86b02b", "decision": {"accion": "CERRAR", "mercado": "", "stop_pb": 0, "objetivo_pb": 0, "fundamento": "El impulso se agotó cerca del objetivo."}, "solo_lectura": false}
+{"tipo": "EJ_ENVIO", "utc": "2027-01-01T12:16:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "operacion": "CIERRE", "intencion_id": "int-a13214fee188c4a4366a", "client_order_id": "al-c-a3d62ee336764f7eba32", "metodo": "POST", "ruta": "/v1/positions/pos-0002/close", "mercado": "BTCUSDT", "motivo": "MODELO", "ventana": "2027-01-01T12:15:00Z", "propuesta_id": "prop-37b6195836b0c2eef6c2", "cantidad": "0.01297", "cuerpo_sha256": "3632037983f0a1e31e4855b76781393dfe8379ad991997ef030d9d84144b9a57"}
+{"tipo": "EJ_ACEPTACION", "utc": "2027-01-01T12:16:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "operacion": "CIERRE", "intencion_id": "int-a13214fee188c4a4366a", "client_order_id": "al-c-a3d62ee336764f7eba32", "order_id": "ord-0005", "estado_plataforma": "pending", "http": 201}
+{"tipo": "EJ_FILL_TOTAL", "utc": "2027-01-01T12:16:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "papel": "CIERRE", "intencion_id": "int-a13214fee188c4a4366a", "fill_id": "ord-0005", "order_id": "ord-0005", "mercado": "BTCUSDT", "cantidad": "0.01297", "precio": "99990", "comision": "0.38906109", "tamano_despues": "0", "origen": "flujo"}
+{"tipo": "EJ_CIERRE", "utc": "2027-01-01T12:16:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "CONFIRMADO", "propuesta_id": "prop-37b6195836b0c2eef6c2", "intencion_id": "int-a13214fee188c4a4366a", "order_id": "ord-0001", "mercado": "BTCUSDT", "motivo": "MODELO", "pnl_neto": "-1.0376", "saldo": "99998.9624", "equity_referencia": "4998.9624", "racha": 1, "nota": "PnL neto por diferencia de saldo informado por la plataforma. Incluye comisiones y swap."}
+{"tipo": "EJ_ESTADO", "utc": "2027-01-01T12:16:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "ARMADO", "autorizacion": "ARMADO", "causas": [], "ultima_sync": "2027-01-01T12:16:00Z", "nivel": 1, "meta": "5250", "equity": "4998.9624", "equity_origen": "plataforma", "margen_piso": "248.9624", "cuenta_prueba": {"equity": "99998.9624", "saldo": "99998.9624", "saldo_inicial": "100000"}, "riesgo": {"dia": 20819, "base_dia": "5000", "racha": 1, "pausa": false, "corte": false}, "incidentes": [], "flujo": "AL_DIA"}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:15:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:16:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:17:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:18:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:19:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:20:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:21:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:22:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:23:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:24:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:25:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:26:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:27:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:28:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:29:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "EJ_PROPUESTA", "utc": "2027-01-01T12:30:19Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "propuesta_id": "prop-7d130d9ee7218e90a594", "sesion": "ses-prueba", "ventana": "2027-01-01T12:30:00Z", "mercado": "BTCUSDT", "accion": "SHORT", "stop_pb": 40, "objetivo_pb": 90, "nivel": 1, "vigente_desde": "2027-01-01T12:31:00Z", "plazo": "2027-01-01T12:31:10Z", "fundamento": "Rechazo en el máximo de la ventana.", "contexto_sha256": "4b8c9c1da2bcc0be5fffba5184850c3ec64e8029dbc3b6541860ceccea66ec35", "candidatos": ["BTCUSDT"]}
+{"tipo": "DECISION", "utc": "2027-01-01T12:30:00Z", "recibida": "2027-01-01T12:30:19Z", "nivel": 1, "equity": "4998.96", "contexto_sha256": "4b8c9c1da2bcc0be5fffba5184850c3ec64e8029dbc3b6541860ceccea66ec35", "decision": {"accion": "SHORT", "mercado": "BTCUSDT", "stop_pb": 40, "objetivo_pb": 90, "fundamento": "Rechazo en el máximo de la ventana."}, "solo_lectura": false, "propuesta_id": "prop-7d130d9ee7218e90a594"}
+{"tipo": "EJ_BLOQUEO", "utc": "2027-01-01T12:31:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "causa": "PAUSA_OPERADOR", "detalle": "Pausa pedida por consola de operador", "persistente": true}
+{"tipo": "EJ_OPERADOR", "utc": "2027-01-01T12:31:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "accion": "PAUSAR_ENTRADAS", "origen": "consola de operador", "resultado": "Entradas pausadas. Vigilancia y protecciones activas."}
+{"tipo": "EJ_ESTADO", "utc": "2027-01-01T12:31:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "BLOQUEADO", "autorizacion": "ARMADO", "causas": ["PAUSA_OPERADOR"], "ultima_sync": "2027-01-01T12:16:00Z", "nivel": 1, "meta": "5250", "equity": "4998.9624", "equity_origen": "plataforma", "margen_piso": "248.9624", "cuenta_prueba": {"equity": "99998.9624", "saldo": "99998.9624", "saldo_inicial": "100000"}, "riesgo": {"dia": 20819, "base_dia": "5000", "racha": 1, "pausa": false, "corte": false}, "incidentes": [], "flujo": "AL_DIA"}
+{"tipo": "EJ_VETO", "utc": "2027-01-01T12:31:00Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "propuesta_id": "prop-7d130d9ee7218e90a594", "ventana": "2027-01-01T12:30:00Z", "mercado": "BTCUSDT", "motivo": "entradas bloqueadas: PAUSA_OPERADOR", "etapa": "local"}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:30:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:31:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:32:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:33:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:34:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:35:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:36:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:37:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:38:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:39:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:40:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:41:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:42:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:43:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:44:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:45:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:46:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:47:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:48:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:49:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:50:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:51:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:52:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:53:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:54:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:55:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:56:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:57:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:58:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T12:59:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:00:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:01:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:02:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:03:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:04:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:05:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:06:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:07:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:08:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:09:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:10:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:11:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:12:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:13:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:14:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:15:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:16:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:17:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:18:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:19:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:20:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:21:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:22:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:23:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:24:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:25:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:26:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:27:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:28:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:29:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"tipo": "MARCAS", "utc": "2027-01-01T13:30:00Z", "precios": {"BTCUSDT": ["100", "100.01", "99.99", "100"]}}
+{"estado": "FIN_DE_PRUEBA", "modo": "SANDBOX", "nivel": 1, "premio_simulado_usd": "0.00", "equity_usd": "4998.96", "posicion_abierta": false, "operaciones_cerradas": 1, "vetos": 1, "bloqueos": ["PAUSA_OPERADOR"], "incidentes": [], "pnl_neto_usd": "-1.04", "nota": "Resultados informados por la plataforma. No son fills simulados.", "tipo": "RESUMEN", "consultas": 3}
+{"tipo": "EJ_FIN_SESION", "utc": "2027-01-01T13:31:12Z", "v": 1, "modo": "SANDBOX", "cuenta": "····0001", "estado": "BLOQUEADO", "causas": ["PAUSA_OPERADOR"], "incidentes": [], "nota": "Sin exposición ni órdenes propias pendientes."}

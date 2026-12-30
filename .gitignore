@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.csv
+*.jsonl
+!muestra.csv
+!ejemplo.jsonl
+resultados/
+.venv-panel/
+panel/web/node_modules/
+!panel/demo/**/*.jsonl
+!panel/web/src/pruebas/escenarios/*.jsonl
+# Ejecucion 0.4: registro durable local, configuracion propia y respaldo previo
+estado/
+ejecucion.json
+respaldo/
+panel/respaldo-antes-del-rediseno/

@@ -1,0 +1,32 @@
+{
+  "_comentario": "Copiá este archivo como ejecucion.json. Sin ese archivo el modo es LOCAL. Nunca escribas claves acá: se piden por consola con entrada oculta.",
+  "modo": "LOCAL",
+  "cuenta_permitida": "",
+  "nivel_declarado": null,
+  "vence_declarado_utc": null,
+  "limites": {
+    "riesgo_usd": "10",
+    "nocional_max_usd": "2500",
+    "perdida_diaria_usd": "30",
+    "reserva_usd": "25",
+    "perdidas_consecutivas": 3
+  },
+  "ejecucion": {
+    "deslizamiento_pb": "10",
+    "deslizamiento_salida_pb": "10",
+    "apalancamiento": "1",
+    "modo_margen": "isolated",
+    "vigencia_envio_s": 10
+  },
+  "sandbox": {
+    "prueba_habilitada": false,
+    "mercado_prueba": "BTCUSDT",
+    "lado_prueba": "LONG",
+    "stop_pb": 50,
+    "objetivo_pb": 100
+  },
+  "live": {
+    "habilitado": false,
+    "habilitado_para_cuenta": ""
+  }
+}

@@ -1,0 +1,53 @@
+ASCENTLAB 0.3  ·  Windows  ·  Codex con ChatGPT  ·  Simulación hasta el nivel 4
+
+Extraé este ZIP en una carpeta nueva. No mezcles los archivos con 0.2.
+Necesitás Python 3.11 o superior y Codex CLI actualizado.
+
+1. CUENTA
+   Si ya tenés Codex CLI, abrí PowerShell y ejecutá
+       codex login status
+   Si hace falta, ejecutá
+       codex login
+   Elegí Sign in with ChatGPT. Para instalar la CLI o actualizarla consultá
+   https://learn.chatgpt.com/docs/cli
+
+2. VERIFICACIÓN
+   Abrí INICIAR.cmd y elegí 5. Esperá CHATGPT_OK. No se consulta al modelo.
+   Si aparece una sesión autenticada por API, el programa se detiene.
+   No pegues claves de OpenAI ni compartas credenciales.
+
+3. PRECIOS
+   Elegí 1. La primera vez se ofrece preparar el entorno de Python.
+   Escribí NAS100 para probar el Nasdaq solo, o presioná Enter para incluir
+   también BTCUSDT y ETHUSDT. SP500 se puede agregar con una coma.
+   Ingresá la clave de datos de prueba de MyFundedPerps cuando se solicite.
+   Se obtiene en https://myfundedperpetuals.com/settings?section=api-keys
+   con Create API Key y Test (Sandbox). Debe comenzar con fp_test_.
+   Esperá DATOS_OK. Una fuente incompleta detiene la prueba.
+
+4. PRIMERA DECISIÓN
+   Elegí 2 y repetí la selección de mercados. Presioná Enter para el modelo
+   predeterminado de la CLI o ingresá un identificador habilitado en /model.
+   Confirmá 1 consulta. IA_VERIFICADA indica una respuesta válida. Esa
+   decisión no se aplica a la cartera.
+
+5. PILOTO
+   Elegí 3 para observar unos 91 minutos, con hasta 6 consultas.
+   La opción 4 cubre unas 24 horas, con hasta 96 consultas. Cada sesión
+   comienza desde USD 5.000 virtuales. Ctrl+C detiene el piloto.
+   La ventana tiene que quedar abierta y la PC despierta.
+   Revisá resultados, luego diario.jsonl dentro de la carpeta de la sesión.
+
+Codex usa el cupo de tu plan de ChatGPT. Verificá /status y la configuración
+de créditos. Sin acceso o sin cupo, el programa se detiene. No hay cambio
+a facturación por clave de API. Las consultas requieren internet.
+
+El instrumento es NAS100 perpetuo de MyFundedPerps. NQ y MNQ de CME quedan
+fuera de este piloto. No hay conexión de envío de órdenes al desafío ni retiros.
+
+EJECUCIÓN 0.4 (opcional, desactivada)
+   Todo lo anterior es modo LOCAL: no envía órdenes. La versión 0.4 agrega
+   ejecución en Sandbox, observación del desafío y un ejecutor Live que
+   viene DESACTIVADO. Nada de eso corre si no creás ejecucion.json.
+   Leé EJECUCION.md antes de usarlo. La consola de operador es EJECUCION.cmd
+   o la opción 7 de INICIAR.cmd. Para volver atrás: VOLVER-A-LOCAL.cmd.
